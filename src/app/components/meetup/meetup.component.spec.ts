@@ -21,11 +21,14 @@ describe('MeetupComponent', () => {
     expect(component).toBeTruthy();
   });
 
-  it('should contain a link to the Meetup group', async () => {
+  it('should link to a Meetup event or to the group page', async () => {
     const fixture = TestBed.createComponent(MeetupComponent);
     await fixture.whenStable();
     const compiled = fixture.nativeElement as HTMLElement;
     const link = compiled.querySelector<HTMLAnchorElement>('#meetup-link');
-    expect(link?.href).toContain('meetup.com/python-catania');
+    // group page or any group's event, locale prefix like /it-IT/ optional, recurring event ids have letters
+    expect(link?.href).toMatch(
+      /^https?:\/\/(www\.)?meetup\.com\/([a-z]{2}(-[a-z]+)?\/)?(python-catania|[^/]+\/events\/\w+)\/?([?#].*)?$/i,
+    );
   });
 });
