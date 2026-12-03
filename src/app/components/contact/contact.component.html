@@ -1,7 +1,7 @@
 <section id="contact" class="bg-(--surface) px-4 py-16 text-center">
   <h2>{{ 'contact.title' | transloco }}</h2>
 
-  <!-- CHAT + CODE side by side -->
+  <!-- CHAT + CHANNEL + CODE side by side -->
   <div class="mt-8 flex flex-wrap justify-center gap-8">
     <app-contact-group [title]="'contact.groups.chat' | transloco">
       <app-contact-button
@@ -9,6 +9,18 @@
         rel="me noopener"
         href="https://t.me/pythoncatania"
         ariaLabel="Telegram"
+        variant="telegram"
+      >
+        <app-icon-telegram />Telegram
+      </app-contact-button>
+    </app-contact-group>
+
+    <app-contact-group [title]="'contact.groups.channel' | transloco">
+      <app-contact-button
+        id="telegram-channel"
+        rel="me noopener"
+        href="https://t.me/python_catania"
+        [ariaLabel]="'contact.telegramChannel' | transloco"
         variant="telegram"
       >
         <app-icon-telegram />Telegram
@@ -40,7 +52,7 @@
       <app-contact-button
         id="linkedin"
         rel="me noopener"
-        href="https://www.linkedin.com/groups/9895708/"
+        href="https://www.linkedin.com/company/python-catania/"
         ariaLabel="LinkedIn"
         variant="secondary"
       >
