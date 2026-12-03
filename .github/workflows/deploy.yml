@@ -37,6 +37,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Test
+        run: npm test -- --watch=false
+
       - name: Compute base href
         id: base-href
         run: |
