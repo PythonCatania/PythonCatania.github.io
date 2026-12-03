@@ -16,8 +16,10 @@
     "cta": "Proponi un talk"
   },
   "contact": {
+    "telegramChannel": "Canale Telegram",
     "title": "Contatti",
     "groups": {
+      "channel": "Canale",
       "chat": "Chat",
       "social": "Social",
       "code": "Codice"

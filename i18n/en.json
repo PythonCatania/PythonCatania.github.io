@@ -16,8 +16,10 @@
     "cta": "Propose a talk"
   },
   "contact": {
+    "telegramChannel": "Telegram channel",
     "title": "Contacts",
     "groups": {
+      "channel": "Channel",
       "chat": "Chat",
       "social": "Social",
       "code": "Code"
