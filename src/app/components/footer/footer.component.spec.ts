@@ -1,10 +1,19 @@
 import { TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
+import { TranslocoTestingModule } from '@jsverse/transloco';
 import { FooterComponent } from './footer.component';
 
 describe('FooterComponent', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [FooterComponent],
+      imports: [
+        FooterComponent,
+        TranslocoTestingModule.forRoot({
+          langs: { it: {} },
+          translocoConfig: { availableLangs: ['it'], defaultLang: 'it' },
+        }),
+      ],
+      providers: [provideRouter([])],
     }).compileComponents();
   });
 

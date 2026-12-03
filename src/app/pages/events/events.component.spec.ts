@@ -3,19 +3,22 @@ import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { EventsComponent } from './events.component';
 import { TranslocoTestingModule } from '@jsverse/transloco';
+import { BASE_URL } from '../../app.config';
 
 describe('EventsComponent', () => {
   let httpMock: HttpTestingController;
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      providers: [
-        provideHttpClient(),
-        provideHttpClientTesting(),
-      ],
+      providers: [provideHttpClient(), provideHttpClientTesting(), { provide: BASE_URL, useValue: '' }],
       imports: [
         TranslocoTestingModule.forRoot({
-          langs: { it: { events: { title: 'Eventi', past: 'Passati', noContent: 'Nessun evento.', attendees: 'partecipanti' } }, en: {} },
+          langs: {
+            it: {
+              events: { title: 'Eventi', past: 'Passati', noContent: 'Nessun evento.', attendees: 'partecipanti' },
+            },
+            en: {},
+          },
           translocoConfig: { defaultLang: 'it' },
         }),
       ],

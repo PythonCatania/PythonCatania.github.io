@@ -3,16 +3,14 @@ import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { BlogComponent } from './blog.component';
 import { TranslocoTestingModule } from '@jsverse/transloco';
+import { BASE_URL } from '../../app.config';
 
 describe('BlogComponent', () => {
   let httpMock: HttpTestingController;
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      providers: [
-        provideHttpClient(),
-        provideHttpClientTesting(),
-      ],
+      providers: [provideHttpClient(), provideHttpClientTesting(), { provide: BASE_URL, useValue: '' }],
       imports: [
         TranslocoTestingModule.forRoot({
           langs: { it: { blog: { title: 'Blog', noContent: 'Nessun articolo.', readMore: 'Leggi di più' } }, en: {} },

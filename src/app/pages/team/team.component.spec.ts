@@ -19,8 +19,8 @@ describe('TeamComponent', () => {
     expect(fixture.componentInstance).toBeTruthy();
   });
 
-  it('should list 3 members', () => {
+  it('should list 4 members', () => {
     const fixture = TestBed.createComponent(TeamComponent);
-    expect(fixture.componentInstance['members'].length).toBe(3);
+    expect(fixture.componentInstance['members'].length).toBe(4);
   });
 });

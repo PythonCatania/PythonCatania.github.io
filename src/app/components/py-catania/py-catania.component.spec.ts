@@ -1,10 +1,18 @@
 import { TestBed } from '@angular/core/testing';
+import { TranslocoTestingModule } from '@jsverse/transloco';
+import italianTranslation from '../../../../public/i18n/it.json';
 import { PyCataniaComponent } from './py-catania.component';
 
 describe('PyCataniaComponent', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [PyCataniaComponent],
+      imports: [
+        PyCataniaComponent,
+        TranslocoTestingModule.forRoot({
+          langs: { it: italianTranslation },
+          translocoConfig: { availableLangs: ['it'], defaultLang: 'it' },
+        }),
+      ],
     }).compileComponents();
   });
 

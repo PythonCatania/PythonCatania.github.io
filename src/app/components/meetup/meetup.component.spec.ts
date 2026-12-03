@@ -1,10 +1,17 @@
 import { TestBed } from '@angular/core/testing';
+import { TranslocoTestingModule } from '@jsverse/transloco';
 import { MeetupComponent } from './meetup.component';
 
 describe('MeetupComponent', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [MeetupComponent],
+      imports: [
+        MeetupComponent,
+        TranslocoTestingModule.forRoot({
+          langs: { it: {} },
+          translocoConfig: { availableLangs: ['it'], defaultLang: 'it' },
+        }),
+      ],
     }).compileComponents();
   });
 
