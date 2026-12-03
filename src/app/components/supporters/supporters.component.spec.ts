@@ -21,4 +21,19 @@ describe('SupportersComponent', () => {
     const fixture = TestBed.createComponent(SupportersComponent);
     expect(fixture.componentInstance).toBeTruthy();
   });
+
+  it('should list the partners in the second row', () => {
+    const fixture = TestBed.createComponent(SupportersComponent);
+    fixture.detectChanges();
+    const lists = (fixture.nativeElement as HTMLElement).querySelectorAll('ul');
+    const links = Array.from(lists[1].querySelectorAll('a'), (anchor) => anchor.getAttribute('href'));
+    expect(lists.length).toBe(2);
+    expect(links).toEqual([
+      'https://eventitech.it/',
+      'https://www.coderful.io/',
+      'https://paradigma.me/',
+      'https://creationdose.com/it/',
+      'https://gdg.community.dev/gdg-catania/',
+    ]);
+  });
 });

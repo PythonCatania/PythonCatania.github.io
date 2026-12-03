@@ -49,6 +49,21 @@
         <app-icon-pycon-italia />PyCon&nbsp;Italia
       </app-contact-button>
     </li>
+  </ul>
+
+  <ul class="mt-10 flex list-none flex-wrap justify-center gap-10 p-0">
+    @for (partner of partners; track partner.id) {
+      <li class="flex flex-col items-center gap-4">
+        <div
+          class="flex h-24 w-24 items-center justify-center rounded-(--radius) border border-(--border) bg-(--surface)"
+        >
+          <img [ngSrc]="partner.logo" alt="" width="64" height="64" />
+        </div>
+        <app-contact-button [id]="partner.id" [href]="partner.url" [ariaLabel]="partner.name" variant="neutral-outline">
+          {{ partner.name }}
+        </app-contact-button>
+      </li>
+    }
 
     <li class="flex flex-col items-center gap-4">
       <div
