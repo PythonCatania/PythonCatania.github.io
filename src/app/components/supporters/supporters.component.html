@@ -2,83 +2,54 @@
   <h2>{{ 'supporters.title' | transloco }}</h2>
 
   <ul class="mt-10 flex list-none flex-wrap justify-center gap-10 p-0">
-    <li class="flex flex-col items-center gap-4">
-      <div
-        class="flex h-24 w-24 items-center justify-center rounded-(--radius) border border-(--border) bg-(--surface) text-5xl"
-      >
-        <app-icon-psf />
-      </div>
-      <app-contact-button
-        id="python-software-foundation"
+    <li>
+      <app-supporter-card
+        linkId="python-software-foundation"
         href="https://www.python.org/"
-        ariaLabel="Python Software Foundation"
+        name="Python Software Foundation"
         variant="primary-outline"
       >
+        <app-icon-psf logo />
         <app-icon-psf /><abbr title="Python Software Foundation">PSF</abbr>
-      </app-contact-button>
+      </app-supporter-card>
     </li>
-
-    <li class="flex flex-col items-center gap-4">
-      <div
-        class="flex h-24 w-24 items-center justify-center rounded-(--radius) border border-(--border) bg-(--surface) text-5xl"
-      >
-        <app-icon-python-italia />
-      </div>
-      <app-contact-button
-        id="python-italia"
+    <li>
+      <app-supporter-card
+        linkId="python-italia"
         href="https://www.python.it/"
-        ariaLabel="Python Italia"
+        name="Python Italia"
         variant="primary-outline"
       >
+        <app-icon-python-italia logo />
         <app-icon-python-italia />Python&nbsp;Italia
-      </app-contact-button>
+      </app-supporter-card>
     </li>
-
-    <li class="flex flex-col items-center gap-4">
-      <div
-        class="flex h-24 w-24 items-center justify-center rounded-(--radius) border border-(--border) bg-(--surface) text-5xl"
-      >
-        <app-icon-pycon-italia />
-      </div>
-      <app-contact-button
-        id="pycon-italia"
-        href="https://www.pycon.it/"
-        ariaLabel="PyCon Italia"
-        variant="neutral-outline"
-      >
+    <li>
+      <app-supporter-card linkId="pycon-italia" href="https://www.pycon.it/" name="PyCon Italia">
+        <app-icon-pycon-italia logo />
         <app-icon-pycon-italia />PyCon&nbsp;Italia
-      </app-contact-button>
+      </app-supporter-card>
     </li>
   </ul>
 
   <ul class="mt-10 flex list-none flex-wrap justify-center gap-10 p-0">
     @for (partner of partners; track partner.id) {
-      <li class="flex flex-col items-center gap-4">
-        <div
-          class="flex h-24 w-24 items-center justify-center rounded-(--radius) border border-(--border) bg-(--surface)"
-        >
-          <img [ngSrc]="partner.logo" alt="" width="64" height="64" />
-        </div>
-        <app-contact-button [id]="partner.id" [href]="partner.url" [ariaLabel]="partner.name" variant="neutral-outline">
+      <li>
+        <app-supporter-card [linkId]="partner.id" [href]="partner.url" [name]="partner.name">
+          <img logo [ngSrc]="partner.logo" alt="" width="64" height="64" />
           {{ partner.name }}
-        </app-contact-button>
+        </app-supporter-card>
       </li>
     }
-
-    <li class="flex flex-col items-center gap-4">
-      <div
-        class="flex h-24 w-24 items-center justify-center rounded-(--radius) border border-(--border) bg-(--surface) text-5xl"
-      >
-        <app-icon-gdg />
-      </div>
-      <app-contact-button
-        id="google-developer-group-catania"
+    <li>
+      <app-supporter-card
+        linkId="google-developer-group-catania"
         href="https://gdg.community.dev/gdg-catania/"
-        ariaLabel="Google Developer Group Catania"
-        variant="neutral-outline"
+        name="Google Developer Group Catania"
       >
+        <app-icon-gdg logo />
         <app-icon-gdg /><abbr title="Google Developer Group">GDG</abbr>&nbsp;Catania
-      </app-contact-button>
+      </app-supporter-card>
     </li>
   </ul>
 </section>

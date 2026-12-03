@@ -1,5 +1,12 @@
+import { Component } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { ContactButtonComponent } from './contact-button.component';
+
+@Component({
+  imports: [ContactButtonComponent],
+  template: `<app-contact-button id="static-id" href="https://example.com" ariaLabel="Test" />`,
+})
+class StaticIdHostComponent {}
 
 describe('ContactButtonComponent', () => {
   let component: ContactButtonComponent;
@@ -20,5 +27,12 @@ describe('ContactButtonComponent', () => {
 
   it('should create', () => {
     expect(component).toBeTruthy();
+  });
+
+  it('should set a static id only on the link', () => {
+    const hostFixture = TestBed.createComponent(StaticIdHostComponent);
+    hostFixture.detectChanges();
+    const elements = (hostFixture.nativeElement as HTMLElement).querySelectorAll('[id="static-id"]');
+    expect(Array.from(elements, (element) => element.tagName)).toEqual(['A']);
   });
 });

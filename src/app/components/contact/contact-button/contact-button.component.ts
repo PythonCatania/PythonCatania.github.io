@@ -11,10 +11,12 @@ const VARIANT_CLASSES = {
   'neutral-outline': 'border-current bg-transparent text-inherit hover:bg-(--surface)',
 } as const;
 
-type ButtonVariant = keyof typeof VARIANT_CLASSES;
+export type ButtonVariant = keyof typeof VARIANT_CLASSES;
 
 @Component({
   selector: 'app-contact-button',
+  // a static id on the host would duplicate the id of the inner link
+  host: { '[attr.id]': 'null' },
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <a
