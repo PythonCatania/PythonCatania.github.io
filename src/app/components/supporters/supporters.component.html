@@ -32,24 +32,5 @@
     </li>
   </ul>
 
-  <ul class="mt-10 flex list-none flex-wrap justify-center gap-10 p-0">
-    @for (partner of partners; track partner.id) {
-      <li>
-        <app-supporter-card [linkId]="partner.id" [href]="partner.url" [name]="partner.name">
-          <img logo [ngSrc]="partner.logo" alt="" width="64" height="64" />
-          {{ partner.name }}
-        </app-supporter-card>
-      </li>
-    }
-    <li>
-      <app-supporter-card
-        linkId="google-developer-group-catania"
-        href="https://gdg.community.dev/gdg-catania/"
-        name="Google Developer Group Catania"
-      >
-        <app-icon-gdg logo />
-        <app-icon-gdg /><abbr title="Google Developer Group">GDG</abbr>&nbsp;Catania
-      </app-supporter-card>
-    </li>
-  </ul>
+  <app-partner-list />
 </section>

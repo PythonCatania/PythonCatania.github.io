@@ -1,8 +1,9 @@
-import { Component } from '@angular/core';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { SupporterCardComponent } from './supporter-card.component';
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [SupporterCardComponent],
   template: `
     <app-supporter-card linkId="test" href="https://example.com" name="Test supporter">
@@ -13,9 +14,9 @@ import { SupporterCardComponent } from './supporter-card.component';
 class TestHostComponent {}
 
 describe('SupporterCardComponent', () => {
-  it('should render the logo in the box and the label in the link', () => {
+  it('should render the logo in the box and the label in the link', async () => {
     const fixture = TestBed.createComponent(TestHostComponent);
-    fixture.detectChanges();
+    await fixture.whenStable();
     const card = (fixture.nativeElement as HTMLElement).querySelector('app-supporter-card');
     const link = card?.querySelector('a#test');
     expect(card?.querySelector('div')?.textContent?.trim()).toBe('logo');

@@ -1,8 +1,9 @@
-import { Component } from '@angular/core';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { ContactButtonComponent } from './contact-button.component';
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [ContactButtonComponent],
   template: `<app-contact-button id="static-id" href="https://example.com" ariaLabel="Test" />`,
 })
@@ -29,9 +30,9 @@ describe('ContactButtonComponent', () => {
     expect(component).toBeTruthy();
   });
 
-  it('should set a static id only on the link', () => {
+  it('should set a static id only on the link', async () => {
     const hostFixture = TestBed.createComponent(StaticIdHostComponent);
-    hostFixture.detectChanges();
+    await hostFixture.whenStable();
     const elements = (hostFixture.nativeElement as HTMLElement).querySelectorAll('[id="static-id"]');
     expect(Array.from(elements, (element) => element.tagName)).toEqual(['A']);
   });

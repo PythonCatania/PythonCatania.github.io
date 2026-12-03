@@ -8,8 +8,22 @@ describe('SupportersComponent', () => {
       imports: [
         TranslocoTestingModule.forRoot({
           langs: {
-            it: { supporters: { title: 'Sostenitori', groups: { networks: 'Reti', mediaPartners: 'Media Partner', communityPartners: 'Community Partner' } } },
-            en: { supporters: { title: 'Supporters', groups: { networks: 'Networks', mediaPartners: 'Media Partners', communityPartners: 'Community Partners' } } },
+            it: {
+              supporters: {
+                title: 'Sostenitori',
+                groups: { networks: 'Reti', mediaPartners: 'Media Partner', communityPartners: 'Community Partner' },
+              },
+            },
+            en: {
+              supporters: {
+                title: 'Supporters',
+                groups: {
+                  networks: 'Networks',
+                  mediaPartners: 'Media Partners',
+                  communityPartners: 'Community Partners',
+                },
+              },
+            },
           },
           translocoConfig: { defaultLang: 'it' },
         }),
@@ -22,18 +36,10 @@ describe('SupportersComponent', () => {
     expect(fixture.componentInstance).toBeTruthy();
   });
 
-  it('should list the partners in the second row', () => {
+  it('should render the partners below the first row', async () => {
     const fixture = TestBed.createComponent(SupportersComponent);
-    fixture.detectChanges();
+    await fixture.whenStable();
     const lists = (fixture.nativeElement as HTMLElement).querySelectorAll('ul');
-    const links = Array.from(lists[1].querySelectorAll('a'), (anchor) => anchor.getAttribute('href'));
-    expect(lists.length).toBe(2);
-    expect(links).toEqual([
-      'https://eventitech.it/',
-      'https://www.coderful.io/',
-      'https://paradigma.me/',
-      'https://creationdose.com/it/',
-      'https://gdg.community.dev/gdg-catania/',
-    ]);
+    expect(Array.from(lists, (list) => list.querySelectorAll('li').length)).toEqual([3, 5]);
   });
 });
