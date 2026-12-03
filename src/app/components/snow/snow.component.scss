@@ -1,0 +1,31 @@
+:host {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+span {
+  position: absolute;
+  top: -10px;
+  border-radius: 50%;
+  background-color: light-dark(#8fb8dc, #ffffff);
+  animation: snowfall linear infinite;
+}
+
+@keyframes snowfall {
+  50% {
+    transform: translate(25px, 50vh);
+  }
+
+  100% {
+    transform: translate(-10px, calc(100vh + 20px));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :host {
+    display: none;
+  }
+}
