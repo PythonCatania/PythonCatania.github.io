@@ -18,9 +18,10 @@ describe('SupporterCardComponent', () => {
     const fixture = TestBed.createComponent(TestHostComponent);
     await fixture.whenStable();
     const card = (fixture.nativeElement as HTMLElement).querySelector('app-supporter-card');
-    const link = card?.querySelector('a#test');
+    const link = card?.querySelector('app-contact-button a');
     expect(card?.querySelector('div')?.textContent?.trim()).toBe('logo');
     expect(link?.textContent?.trim()).toBe('label');
+    expect(link?.id).toBe('test');
     expect(link?.getAttribute('href')).toBe('https://example.com');
     expect(link?.getAttribute('aria-label')).toBe('Test supporter');
   });
