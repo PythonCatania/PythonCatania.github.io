@@ -11,7 +11,22 @@
     "attendees": 22,
     "url": "https://www.meetup.com/python-catania/events/317513866/",
     "gallery": [],
-    "speakers": []
+    "speakers": [
+      {
+        "name": "Carmelo Riolo",
+        "image": "/images/events-speakers/CarmeloRiolo.jpeg",
+        "topic": "Deploy your Python app on Kubernetes",
+        "topicEn": "Deploy your Python app on Kubernetes",
+        "slide": "https://docs.google.com/presentation/d/1aLmSk1V0HO2bLu5l3lJ_5y3diHacp6Goir6RoVaWeXM/edit?slide=id.p#slide=id.p",
+        "project": "https://github.com/rioloc/python-app-k8s-obs-demo"
+      },
+      {
+        "name": "Lorenzo Catania",
+        "image": "/images/events-speakers/LorenzoCatania.jpeg",
+        "topic": "\"Compile\"-time checks in Python",
+        "topicEn": "\"Compile\"-time checks in Python"
+      }
+    ]
   },
   {
     "id": 316796896,
