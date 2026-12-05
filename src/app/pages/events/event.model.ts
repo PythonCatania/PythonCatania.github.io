@@ -1,0 +1,39 @@
+export interface Speaker {
+  readonly name: string;
+  readonly image?: string;
+  readonly topic: string;
+  readonly topicEn: string;
+  readonly slide?: string;
+  readonly project?: string;
+  readonly project2?: string;
+  readonly paper?: string;
+  readonly demo?: string;
+}
+
+export interface MeetupEvent {
+  readonly id: number;
+  readonly title: string;
+  readonly date: string;
+  readonly image?: string;
+  readonly description: string;
+  readonly descriptionEn: string;
+  readonly fullDescription: string;
+  readonly fullDescriptionEn: string;
+  readonly attendees: number;
+  readonly url: string;
+  readonly videos?: { id: string; title: string }[];
+  readonly gallery: string[];
+  readonly speakers: Speaker[];
+}
+
+export interface SpeakerTalk {
+  readonly event: MeetupEvent;
+  readonly talk: Speaker;
+}
+
+export interface SpeakerProfile {
+  readonly slug: string;
+  readonly name: string;
+  readonly image?: string;
+  readonly talks: readonly SpeakerTalk[];
+}

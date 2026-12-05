@@ -36,116 +36,13 @@
           <ul class="grid list-none grid-cols-1 gap-3 p-0 sm:grid-cols-2">
             @for (speaker of event()!.speakers; track speaker.name) {
               <li class="flex items-start gap-3 rounded-(--radius) border border-(--border) bg-(--surface) p-4">
-                @if (speaker.image) {
-                  <img
-                    [ngSrc]="speaker.image"
-                    width="40"
-                    height="40"
-                    [alt]="speaker.name"
-                    class="h-10 w-10 shrink-0 rounded-full object-cover"
-                  />
-                } @else {
-                  <div
-                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-(--color-primary)/15 text-lg font-bold text-(--color-primary)"
-                  >
-                    {{ speaker.name.charAt(0) }}
-                  </div>
-                }
+                <app-speaker-avatar [name]="speaker.name" [image]="speaker.image" />
                 <div>
                   <p class="font-medium">{{ speaker.name }}</p>
                   <p class="text-sm text-(--color-muted)">
                     {{ activeLang() === 'en' ? speaker.topicEn : speaker.topic }}
                   </p>
-                  @if (
-                    speaker.slide ||
-                    speaker.project ||
-                    speaker.project2 ||
-                    speaker.paper ||
-                    speaker.demo
-                  ) {
-                    <div class="mt-2 flex flex-wrap gap-3">
-                      @if (speaker.slide) {
-                        <a
-                          [href]="speaker.slide"
-                          target="_blank"
-                          rel="noopener"
-                          class="inline-flex cursor-pointer items-center justify-center gap-2 rounded-(--radius) border-2 border-(--color-secondary) bg-(--color-secondary) px-4 py-2 text-sm font-semibold text-white no-underline transition-colors hover:border-(--color-secondary-hover) hover:bg-(--color-secondary-hover) hover:text-white [&_svg]:shrink-0"
-                        >
-                          <svg
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2"
-                            class="h-4 w-4"
-                            aria-hidden="true"
-                          >
-                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                            <polyline points="14 2 14 8 20 8" />
-                            <line x1="16" y1="13" x2="8" y2="13" />
-                            <line x1="16" y1="17" x2="8" y2="17" />
-                            <polyline points="10 9 9 9 8 9" />
-                          </svg>
-                          Slides
-                        </a>
-                      }
-                      @if (speaker.paper) {
-                        <a
-                          [href]="speaker.paper"
-                          target="_blank"
-                          rel="noopener"
-                          class="inline-flex cursor-pointer items-center justify-center gap-2 rounded-(--radius) border-2 border-(--color-secondary) bg-(--color-secondary) px-4 py-2 text-sm font-semibold text-white no-underline transition-colors hover:border-(--color-secondary-hover) hover:bg-(--color-secondary-hover) hover:text-white [&_svg]:shrink-0"
-                        >
-                          <svg
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2"
-                            class="h-4 w-4"
-                            aria-hidden="true"
-                          >
-                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                            <polyline points="14 2 14 8 20 8" />
-                            <line x1="12" y1="17" x2="12" y2="11" />
-                            <line x1="9" y1="14" x2="15" y2="14" />
-                          </svg>
-                          Paper
-                        </a>
-                      }
-                      @if (speaker.project) {
-                        <a
-                          [href]="speaker.project"
-                          target="_blank"
-                          rel="noopener"
-                          class="inline-flex cursor-pointer items-center justify-center gap-2 rounded-(--radius) border-2 border-(--color-primary) bg-(--color-primary) px-4 py-2 text-sm font-semibold text-white no-underline transition-colors hover:border-(--color-primary-hover) hover:bg-(--color-primary-hover) hover:text-white [&_svg]:shrink-0"
-                        >
-                          <app-icon-github />
-                          Project
-                        </a>
-                      }
-                      @if (speaker.project2) {
-                        <a
-                          [href]="speaker.project2"
-                          target="_blank"
-                          rel="noopener"
-                          class="inline-flex cursor-pointer items-center justify-center gap-2 rounded-(--radius) border-2 border-(--color-primary) bg-(--color-primary) px-4 py-2 text-sm font-semibold text-white no-underline transition-colors hover:border-(--color-primary-hover) hover:bg-(--color-primary-hover) hover:text-white [&_svg]:shrink-0"
-                        >
-                          <app-icon-github />
-                          Code
-                        </a>
-                      }
-                      @if (speaker.demo) {
-                        <a
-                          [href]="speaker.demo"
-                          target="_blank"
-                          rel="noopener"
-                          class="inline-flex cursor-pointer items-center justify-center gap-2 rounded-(--radius) border-2 border-(--color-secondary) bg-(--color-secondary) px-4 py-2 text-sm font-semibold text-white no-underline transition-colors hover:border-(--color-secondary-hover) hover:bg-(--color-secondary-hover) hover:text-white [&_svg]:shrink-0"
-                        >
-                          <app-icon-globe />
-                          Demo
-                        </a>
-                      }
-                    </div>
-                  }
+                  <app-speaker-links [talk]="speaker" />
                 </div>
               </li>
             }

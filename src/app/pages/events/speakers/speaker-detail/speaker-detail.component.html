@@ -1,0 +1,42 @@
+<section class="px-4 py-16">
+  <div class="mx-auto max-w-3xl">
+    <app-events-tabs />
+    <a
+      routerLink="/events/speakers"
+      class="mb-8 inline-flex items-center gap-1 text-sm text-(--color-muted) no-underline hover:text-(--color-primary)"
+      >← {{ 'events.backToSpeakers' | transloco }}</a
+    >
+
+    @if (speaker(); as speaker) {
+      <div class="mb-8 flex items-center gap-4">
+        <app-speaker-avatar [name]="speaker.name" [image]="speaker.image" decorative [size]="80" />
+        <h1 class="text-3xl font-bold">{{ speaker.name }}</h1>
+      </div>
+      <ul class="flex list-none flex-col gap-4 p-0">
+        @for (entry of speaker.talks; track entry.event.id) {
+          <li class="rounded-(--radius) border border-(--border) bg-(--surface) p-5">
+            <h2 class="mb-1 text-lg font-semibold">
+              <a [routerLink]="['/events', entry.event.id]" class="text-inherit no-underline hover:underline">{{
+                entry.event.title
+              }}</a>
+            </h2>
+            <p class="mb-3 text-sm text-(--color-muted)">
+              📅 {{ entry.event.date }} &nbsp;·&nbsp;
+              <a
+                [href]="entry.event.url"
+                target="_blank"
+                rel="noopener"
+                class="text-(--color-primary) no-underline hover:underline"
+                >{{ 'events.viewOnMeetup' | transloco }} →</a
+              >
+            </p>
+            <p class="text-(--color-muted)">{{ activeLang() === 'en' ? entry.talk.topicEn : entry.talk.topic }}</p>
+            <app-speaker-links [talk]="entry.talk" />
+          </li>
+        }
+      </ul>
+    } @else if (speaker() === null) {
+      <p class="text-center text-(--color-muted)">{{ 'events.speakerNotFound' | transloco }}</p>
+    }
+  </div>
+</section>

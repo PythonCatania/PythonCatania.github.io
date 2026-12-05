@@ -1,0 +1,44 @@
+<section class="px-4 py-16">
+  <div class="mx-auto max-w-4xl">
+    <app-events-tabs />
+    <h1 class="mb-8 text-center text-3xl font-bold">{{ 'events.speakers' | transloco }}</h1>
+    @if (speakers().length === 0) {
+      <p class="text-center text-(--color-muted)">{{ 'events.noSpeakers' | transloco }}</p>
+    } @else {
+      <div class="mx-auto mb-8 max-w-md">
+        <label for="speaker-search" class="sr-only">{{ 'events.searchSpeakers' | transloco }}</label>
+        <input
+          #search
+          id="speaker-search"
+          type="search"
+          autocomplete="off"
+          [value]="query()"
+          (input)="query.set(search.value)"
+          [placeholder]="'events.searchSpeakersPlaceholder' | transloco"
+          class="w-full rounded-(--radius) border border-(--border) bg-(--surface) px-4 py-2 text-inherit focus:border-(--color-primary) focus:outline-none"
+        />
+      </div>
+      @if (filteredSpeakers().length === 0) {
+        <p class="text-center text-(--color-muted)" role="status">{{ 'events.noSpeakersMatch' | transloco }}</p>
+      }
+    }
+    <ul class="grid list-none grid-cols-1 gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3">
+      @for (speaker of filteredSpeakers(); track speaker.slug) {
+        <li>
+          <a
+            [routerLink]="['/events/speakers', speaker.slug]"
+            class="flex h-full items-center gap-4 rounded-(--radius) border border-(--border) bg-(--surface) p-4 text-inherit no-underline transition-colors hover:border-(--color-primary)"
+          >
+            <app-speaker-avatar [name]="speaker.name" [image]="speaker.image" decorative [size]="56" />
+            <span>
+              <span class="block font-medium">{{ speaker.name }}</span>
+              <span class="block text-sm text-(--color-muted)">{{
+                'events.talkCount' | transloco: { count: speaker.talks.length }
+              }}</span>
+            </span>
+          </a>
+        </li>
+      }
+    </ul>
+  </div>
+</section>

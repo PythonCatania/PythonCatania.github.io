@@ -14,7 +14,10 @@ describe('EventDetailComponent', () => {
     await TestBed.configureTestingModule({
       imports: [
         EventDetailComponent,
-        TranslocoTestingModule.forRoot({ langs: { en: {}, it: {} }, translocoConfig: { availableLangs: ['en', 'it'], defaultLang: 'it' } }),
+        TranslocoTestingModule.forRoot({
+          langs: { en: {}, it: {} },
+          translocoConfig: { availableLangs: ['en', 'it'], defaultLang: 'it' },
+        }),
       ],
       providers: [
         provideHttpClient(),

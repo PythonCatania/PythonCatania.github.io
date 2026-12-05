@@ -1,5 +1,6 @@
 <section class="px-4 py-16">
   <div class="mx-auto max-w-4xl">
+    <app-events-tabs />
     <h1 class="mb-8 text-center text-3xl font-bold">{{ 'events.title' | transloco }}</h1>
     @if (events().length === 0) {
       <p class="text-center text-(--color-muted)">{{ 'events.noContent' | transloco }}</p>
