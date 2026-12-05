@@ -10,7 +10,18 @@
     "fullDescriptionEn": "The Python Catania community gathered at Paradigma, viale Africa 31 in Catania, for the Christmas meetup \"Santa Claude Is Coming To Town\". The evening featured talks by Carmelo Riolo and Lorenzo Catania, the latest news about the Python language, space for creativity with questions and discussions, and concluded with the customary DevDinner for those who wanted to continue the evening together.",
     "attendees": 22,
     "url": "https://www.meetup.com/python-catania/events/317513866/",
-    "gallery": [],
+    "gallery": [
+      "/images/events/04-12-2026/IMG20261204193648.jpg",
+      "/images/events/04-12-2026/IMG_20261204_194626.jpg",
+      "/images/events/04-12-2026/IMG_20261204_194630.jpg",
+      "/images/events/04-12-2026/IMG_20261204_194645.jpg",
+      "/images/events/04-12-2026/IMG_20261204_201952.jpg",
+      "/images/events/04-12-2026/IMG_20261204_202007.jpg",
+      "/images/events/04-12-2026/IMG_20261204_202338.jpg",
+      "/images/events/04-12-2026/IMG20261204204049.jpg",
+      "/images/events/04-12-2026/IMG20261204204317.jpg",
+      "/images/events/04-12-2026/IMG20261204204320.jpg"
+    ],
     "speakers": [
       {
         "name": "Carmelo Riolo",
@@ -39,7 +50,21 @@
     "fullDescriptionEn": "The Python Catania community gathered at CreationDose, via Antonino di Sangiuliano 197 in Catania, for the \"Non si babbIA!\" meetup. The evening featured the talk \"The Pit is On: Pyth-On\" about the intuition that only switches on when everything else switches off, news about Python and Rust tooling, space for creativity with questions and discussions, short hands-on technical sessions, and concluded with the customary PyDinner for those who wanted to continue the evening together.",
     "attendees": 17,
     "url": "https://www.meetup.com/python-catania/events/316796896/",
-    "gallery": [],
+    "gallery": [
+      "/images/events/21-10-2026/IMG20261021185049.jpg",
+      "/images/events/21-10-2026/IMG20261021185711.jpg",
+      "/images/events/21-10-2026/IMG_20261021_191148.jpg",
+      "/images/events/21-10-2026/IMG20261021191903.jpg",
+      "/images/events/21-10-2026/IMG20261021191918.jpg",
+      "/images/events/21-10-2026/IMG20261021192302.jpg",
+      "/images/events/21-10-2026/IMG_20261021_194534.jpg",
+      "/images/events/21-10-2026/IMG20261021195651.jpg",
+      "/images/events/21-10-2026/IMG20261021200810.jpg",
+      "/images/events/21-10-2026/IMG_20261021_203651.jpg",
+      "/images/events/21-10-2026/IMG20261021211214.jpg",
+      "/images/events/21-10-2026/IMG20261021215604.jpg",
+      "/images/events/21-10-2026/IMG20261021215647.jpg"
+    ],
     "speakers": [
       {
         "name": "Francesco Genovese",
