@@ -1,5 +1,19 @@
 [
   {
+    "id": 317513866,
+    "title": "Santa Claude Is Coming To Town 🎅🎄",
+    "date": "2026-12-04",
+    "image": "/images/events/04-12-2026/event-317513866.jpg",
+    "description": "La community di Python Catania si incontra per il meetup natalizio \"Santa Claude Is Coming To Town\": talk dei nostri esperti, novità sul linguaggio Python, spazio alla creatività e una buona fetta di pandoro.",
+    "descriptionEn": "The Python Catania community meets for the Christmas meetup \"Santa Claude Is Coming To Town\": talks by our experts, news about the Python language, space for creativity and a good slice of pandoro.",
+    "fullDescription": "La community Python Catania si è ritrovata presso la sede di Paradigma, in viale Africa 31 a Catania, per il meetup natalizio \"Santa Claude Is Coming To Town\". La serata ha incluso i talk di Carmelo Riolo e Lorenzo Catania, la condivisione delle ultime novità sul linguaggio Python, spazio alla creatività con domande e discussioni e si è conclusa con la consueta DevDinner per chi voleva proseguire la serata in compagnia.",
+    "fullDescriptionEn": "The Python Catania community gathered at Paradigma, viale Africa 31 in Catania, for the Christmas meetup \"Santa Claude Is Coming To Town\". The evening featured talks by Carmelo Riolo and Lorenzo Catania, the latest news about the Python language, space for creativity with questions and discussions, and concluded with the customary DevDinner for those who wanted to continue the evening together.",
+    "attendees": 22,
+    "url": "https://www.meetup.com/python-catania/events/317513866/",
+    "gallery": [],
+    "speakers": []
+  },
+  {
     "id": 316796896,
     "title": "Meetup Python Catania - Non si babbIA! 🤖🐍",
     "date": "2026-10-21",
