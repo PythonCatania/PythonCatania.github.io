@@ -19,7 +19,7 @@ import { booleanAttribute, ChangeDetectionStrategy, Component, computed, input }
       />
     } @else {
       <div
-        class="flex shrink-0 items-center justify-center rounded-full bg-(--color-primary)/15 font-bold text-(--color-primary)"
+        class="flex shrink-0 items-center justify-center rounded-full bg-(--color-primary)/15 font-bold text-(--color-primary-text)"
         [style.width.px]="size()"
         [style.height.px]="size()"
         [style.font-size.px]="size() * 0.45"

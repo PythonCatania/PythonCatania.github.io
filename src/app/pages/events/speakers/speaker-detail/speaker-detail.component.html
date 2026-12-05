@@ -3,7 +3,7 @@
     <app-events-tabs />
     <a
       routerLink="/events/speakers"
-      class="mb-8 inline-flex items-center gap-1 text-sm text-(--color-muted) no-underline hover:text-(--color-primary)"
+      class="mb-8 inline-flex items-center gap-1 text-sm text-(--color-muted) no-underline hover:text-(--color-primary-text)"
       >← {{ 'events.backToSpeakers' | transloco }}</a
     >
 
@@ -26,7 +26,7 @@
                 [href]="entry.event.url"
                 target="_blank"
                 rel="noopener"
-                class="text-(--color-primary) no-underline hover:underline"
+                class="text-(--color-primary-text) no-underline hover:underline"
                 >{{ 'events.viewOnMeetup' | transloco }} →</a
               >
             </p>

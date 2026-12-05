@@ -52,7 +52,7 @@
       <li class="flex list-none items-center">
         <a
           routerLink="/events"
-          routerLinkActive="text-(--color-primary)"
+          routerLinkActive="text-(--color-primary-text)"
           (click)="closeDropdown($event)"
           class="block rounded-[calc(var(--radius)-2px)] px-3 py-2 text-inherit no-underline hover:bg-(--surface)"
           >{{ 'nav.events' | transloco }}</a
@@ -63,7 +63,7 @@
       <li class="flex list-none items-center">
         <a
           routerLink="/chi-siamo"
-          routerLinkActive="text-(--color-primary)"
+          routerLinkActive="text-(--color-primary-text)"
           (click)="closeDropdown($event)"
           class="block rounded-[calc(var(--radius)-2px)] px-3 py-2 text-inherit no-underline hover:bg-(--surface)"
           >{{ 'nav.about' | transloco }}</a
@@ -96,7 +96,7 @@
                 <li class="block">
                   <a
                     routerLink="/blog"
-                    routerLinkActive="text-(--color-primary)"
+                    routerLinkActive="text-(--color-primary-text)"
                     (click)="closeDropdown($event)"
                     class="block rounded-[calc(var(--radius)-2px)] px-3 py-2 text-inherit no-underline hover:bg-(--surface)"
                     >{{ 'nav.blog' | transloco }}</a

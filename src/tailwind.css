@@ -4,6 +4,8 @@
 @theme {
   --color-primary: #f50000;
   --color-primary-hover: #bd3c13;
+  /* Lighter red for text: #f50000 is hard to read on the dark background. */
+  --color-primary-text: light-dark(#d00000, #ff6b6b);
   --color-secondary: #0070bc;
   --color-secondary-hover: #005a96;
 }
@@ -79,7 +81,7 @@
   }
 
   a:not([role='button']) {
-    color: var(--color-primary);
+    color: var(--color-primary-text);
     text-decoration: underline;
 
     &:hover {

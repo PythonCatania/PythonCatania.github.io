@@ -12,7 +12,7 @@
           <p class="mb-4 text-(--color-muted)">{{ activeLang() === 'en' ? post.contentEn : post.content }}</p>
           <a
             [routerLink]="['/blog', post.id]"
-            class="inline-flex items-center gap-1 text-(--color-primary) no-underline hover:underline"
+            class="inline-flex items-center gap-1 text-(--color-primary-text) no-underline hover:underline"
             >{{ 'blog.readMore' | transloco }} →</a
           >
         </li>

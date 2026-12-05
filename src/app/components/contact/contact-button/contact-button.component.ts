@@ -7,7 +7,7 @@ const VARIANT_CLASSES = {
     'border-secondary bg-secondary text-white hover:border-secondary-hover hover:bg-secondary-hover hover:text-white',
   telegram: 'border-[#2aabee] bg-[#2aabee] text-white hover:border-[#1d96d4] hover:bg-[#1d96d4] hover:text-white',
   'primary-outline':
-    'border-[#f50000] bg-transparent text-[#f50000] hover:border-[#f50000] hover:bg-[#f50000]/10 hover:text-[#f50000]',
+    'border-(--color-primary-text) bg-transparent text-(--color-primary-text) hover:border-(--color-primary-text) hover:bg-(--color-primary-text)/10 hover:text-(--color-primary-text)',
   'neutral-outline': 'border-current bg-transparent text-inherit hover:bg-(--surface)',
 } as const;
 
