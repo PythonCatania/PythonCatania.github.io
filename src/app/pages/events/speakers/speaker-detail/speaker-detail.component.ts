@@ -8,10 +8,18 @@ import { SpeakerProfile } from '../../event.model';
 import { EventsTabsComponent } from '../../shared/events-tabs/events-tabs.component';
 import { SpeakerAvatarComponent } from '../../shared/speaker-avatar/speaker-avatar.component';
 import { SpeakerLinksComponent } from '../../shared/speaker-links/speaker-links.component';
+import { SpeakerProfileLinksComponent } from '../../shared/speaker-profile-links/speaker-profile-links.component';
 
 @Component({
   selector: 'app-speaker-detail',
-  imports: [TranslocoModule, RouterLink, EventsTabsComponent, SpeakerAvatarComponent, SpeakerLinksComponent],
+  imports: [
+    TranslocoModule,
+    RouterLink,
+    EventsTabsComponent,
+    SpeakerAvatarComponent,
+    SpeakerLinksComponent,
+    SpeakerProfileLinksComponent,
+  ],
   templateUrl: './speaker-detail.component.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })

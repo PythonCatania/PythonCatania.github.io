@@ -1,5 +1,14 @@
 import { MeetupEvent, SpeakerProfile, SpeakerTalk } from './event.model';
 
+interface ProfileDraft {
+  name: string;
+  image?: string;
+  website?: string;
+  linkedin?: string;
+  github?: string;
+  talks: SpeakerTalk[];
+}
+
 export function speakerSlug(name: string): string {
   return name
     .normalize('NFD')
@@ -17,17 +26,20 @@ export function filterSpeakers(speakers: readonly SpeakerProfile[], query: strin
 
 /**
  * Groups talks by speaker slug, so names differing only in accents or punctuation share one page.
- * Talks are newest first and the avatar is the newest non-empty image; event dates are ISO strings.
+ * Talks are newest first; the avatar and personal links are the newest non-empty values. Event dates are ISO strings.
  */
 export function groupSpeakersByName(events: readonly MeetupEvent[]): SpeakerProfile[] {
   const newestFirst = [...events].sort((first, second) => second.date.localeCompare(first.date));
-  const profiles = new Map<string, { name: string; image?: string; talks: SpeakerTalk[] }>();
+  const profiles = new Map<string, ProfileDraft>();
 
   for (const event of newestFirst) {
     for (const talk of event.speakers ?? []) {
       const slug = speakerSlug(talk.name);
       const profile = profiles.get(slug) ?? { name: talk.name, talks: [] };
       profile.image ??= talk.image || undefined;
+      profile.website ??= talk.website || undefined;
+      profile.linkedin ??= talk.linkedin || undefined;
+      profile.github ??= talk.github || undefined;
       profile.talks.push({ event, talk });
       profiles.set(slug, profile);
     }

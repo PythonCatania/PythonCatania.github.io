@@ -10,7 +10,10 @@
     @if (speaker(); as speaker) {
       <div class="mb-8 flex items-center gap-4">
         <app-speaker-avatar [name]="speaker.name" [image]="speaker.image" decorative [size]="80" />
-        <h1 class="text-3xl font-bold">{{ speaker.name }}</h1>
+        <div>
+          <h1 class="text-3xl font-bold">{{ speaker.name }}</h1>
+          <app-speaker-profile-links [speaker]="speaker" />
+        </div>
       </div>
       <ul class="flex list-none flex-col gap-4 p-0">
         @for (entry of speaker.talks; track entry.event.id) {

@@ -82,7 +82,10 @@
         "topicEn": "AI PY skills: news about Python & Rust tooling",
         "image": "/images/about/StefanoBorziTalk.jpeg",
         "slide": "https://slides.com/stefanoborzi/code-e7d3ed/fullscreen#/2",
-        "project": "https://github.com/PythonCatania/ai-py-skills"
+        "project": "https://github.com/PythonCatania/ai-py-skills",
+        "website": "https://stefanoborzi.dev",
+        "linkedin": "https://www.linkedin.com/in/stefanoborzi",
+        "github": "https://github.com/Helias"
       }
     ]
   },

@@ -52,6 +52,22 @@ describe('groupSpeakersByName', () => {
     expect(andrea.image).toBeUndefined();
   });
 
+  it('should take each personal link from whichever talk sets it, newest first', () => {
+    const [andrea] = groupSpeakersByName([
+      buildEvent(1, '2024-02-01', [
+        { name: 'Andrea', topic: '', topicEn: '', github: 'https://github.com/old', linkedin: 'https://linkedin' },
+      ]),
+      buildEvent(2, '2025-05-16', [
+        { name: 'Andrea', topic: '', topicEn: '', github: 'https://github.com/new', website: '' },
+      ]),
+    ]);
+    expect([andrea.website, andrea.linkedin, andrea.github]).toEqual([
+      undefined,
+      'https://linkedin',
+      'https://github.com/new',
+    ]);
+  });
+
   it('should tolerate events without speakers', () => {
     expect(groupSpeakersByName([buildEvent(4, '2026-12-04', [])])).toEqual([]);
   });

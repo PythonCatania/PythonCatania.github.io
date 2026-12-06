@@ -8,6 +8,10 @@ export interface Speaker {
   readonly project2?: string;
   readonly paper?: string;
   readonly demo?: string;
+  /** Personal links of the speaker, not of the talk: set them on any one of the speaker's talks. */
+  readonly website?: string;
+  readonly linkedin?: string;
+  readonly github?: string;
 }
 
 export interface MeetupEvent {
@@ -35,5 +39,8 @@ export interface SpeakerProfile {
   readonly slug: string;
   readonly name: string;
   readonly image?: string;
+  readonly website?: string;
+  readonly linkedin?: string;
+  readonly github?: string;
   readonly talks: readonly SpeakerTalk[];
 }
