@@ -80,7 +80,8 @@
         "topicEn": "The Pit is On: Pyth-On, the intuition that only switches on when everything else switches off",
         "image": "/images/events-speakers/FrancescoGenovese.jpeg",
         "slide": "https://bit.ly/4Ae6gcb",
-        "website": "https://encreade.com"
+        "website": "https://encreade.com",
+        "linkedin": "https://www.linkedin.com/in/encreade"
       },
       {
         "name": "Stefano Borzì",
@@ -248,7 +249,7 @@
         "image": "/images/events-speakers/DarioCamonita.jpeg",
         "project": "https://github.com/danterolle/dsbd",
         "website": "https://danterolle.github.io",
-        "linkedin": "https://www.linkedin.com/in/dario-c-74a887149",
+        "linkedin": "https://www.linkedin.com/in/dario-camonita",
         "github": "https://github.com/danterolle"
       },
       {
@@ -558,7 +559,6 @@
         "topicEn": "MicroPython",
         "image": "/images/events-speakers/SalvatoreSanfilippo.jpeg",
         "website": "https://antirez.com",
-        "linkedin": "https://www.linkedin.com/in/salvatore-sanfilippo-b52b47249",
         "github": "https://github.com/antirez"
       },
       {
