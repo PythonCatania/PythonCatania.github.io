@@ -34,6 +34,19 @@ describe('SpeakerLinksComponent', () => {
     ]);
   });
 
+  it('should show the GitHub icon only for GitHub repositories', () => {
+    fixture.componentRef.setInput('talk', {
+      name: 'Stefano',
+      topic: 'Argomento',
+      topicEn: 'Topic',
+      project: 'https://github.com/owner/repo',
+      project2: 'https://codeberg.org/owner/repo',
+    });
+    fixture.detectChanges();
+    const anchors = (fixture.nativeElement as HTMLElement).querySelectorAll('a');
+    expect(Array.from(anchors, (anchor) => !!anchor.querySelector('app-icon-github'))).toEqual([true, false]);
+  });
+
   it('should render nothing without links', () => {
     fixture.componentRef.setInput('talk', { name: 'Stefano', topic: 'Argomento', topicEn: 'Topic' });
     fixture.detectChanges();

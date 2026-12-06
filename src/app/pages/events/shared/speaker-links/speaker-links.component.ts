@@ -24,10 +24,14 @@ export class SpeakerLinksComponent {
     const candidates: { href?: string; label: string; icon: TalkLink['icon']; primary: boolean }[] = [
       { href: talk.slide, label: 'Slides', icon: 'slide', primary: false },
       { href: talk.paper, label: 'Paper', icon: 'paper', primary: false },
-      { href: talk.project, label: 'Project', icon: 'github', primary: true },
-      { href: talk.project2, label: 'Code', icon: 'github', primary: true },
+      { href: talk.project, label: 'Project', icon: repositoryIcon(talk.project), primary: true },
+      { href: talk.project2, label: 'Code', icon: repositoryIcon(talk.project2), primary: true },
       { href: talk.demo, label: 'Demo', icon: 'globe', primary: false },
     ];
     return candidates.filter((link): link is TalkLink => !!link.href);
   });
+}
+
+function repositoryIcon(href: string | undefined): TalkLink['icon'] {
+  return href?.startsWith('https://github.com/') ? 'github' : 'globe';
 }

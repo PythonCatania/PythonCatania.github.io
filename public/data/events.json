@@ -41,6 +41,8 @@
         "image": "/images/events-speakers/LorenzoCatania.jpeg",
         "topic": "\"Compile\"-time checks in Python",
         "topicEn": "\"Compile\"-time checks in Python",
+        "slide": "https://aegroto-python-catania-speech-12-2026.surge.sh/",
+        "project": "https://codeberg.org/aegroto/python-catania-speech-12-2026",
         "website": "https://aegroto.github.io",
         "linkedin": "https://www.linkedin.com/in/lorenzo-catania-aegroto",
         "github": "https://github.com/aegroto"
