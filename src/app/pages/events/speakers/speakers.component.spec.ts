@@ -21,7 +21,6 @@ describe('SpeakersComponent', () => {
                 noSpeakers: 'Nessuno',
                 noSpeakersMatch: 'Nessuna corrispondenza',
                 searchSpeakers: 'Cerca uno speaker',
-                talkCount: 'Talk: {{ count }}',
               },
             },
           },
@@ -53,7 +52,6 @@ describe('SpeakersComponent', () => {
       '/events/speakers/andrea-modica',
       '/events/speakers/stefano-borzi',
     ]);
-    expect(anchors[0].textContent).toContain('Talk: 1');
   });
 
   it('should show the empty state without speakers', async () => {

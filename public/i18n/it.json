@@ -46,7 +46,6 @@
     "noSpeakers": "Nessuno speaker disponibile.",
     "backToSpeakers": "Torna agli speaker",
     "speakerNotFound": "Speaker non trovato.",
-    "talkCount": "Talk: {{ count }}",
     "searchSpeakers": "Cerca uno speaker",
     "searchSpeakersPlaceholder": "Cerca per nome…",
     "noSpeakersMatch": "Nessuno speaker corrisponde alla ricerca."

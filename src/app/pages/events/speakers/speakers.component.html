@@ -29,13 +29,8 @@
             [routerLink]="['/events/speakers', speaker.slug]"
             class="flex h-full items-center gap-4 rounded-(--radius) border border-(--border) bg-(--surface) p-4 text-inherit no-underline transition-colors hover:border-(--color-primary)"
           >
-            <app-speaker-avatar [name]="speaker.name" [image]="speaker.image" decorative [size]="56" />
-            <span>
-              <span class="block font-medium">{{ speaker.name }}</span>
-              <span class="block text-sm text-(--color-muted)">{{
-                'events.talkCount' | transloco: { count: speaker.talks.length }
-              }}</span>
-            </span>
+            <app-speaker-avatar [name]="speaker.name" [image]="speaker.image" decorative [size]="80" />
+            <span class="text-lg font-medium">{{ speaker.name }}</span>
           </a>
         </li>
       }
