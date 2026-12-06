@@ -32,13 +32,18 @@
         "topic": "Deploy your Python app on Kubernetes",
         "topicEn": "Deploy your Python app on Kubernetes",
         "slide": "https://docs.google.com/presentation/d/1aLmSk1V0HO2bLu5l3lJ_5y3diHacp6Goir6RoVaWeXM/edit?slide=id.p#slide=id.p",
-        "project": "https://github.com/rioloc/python-app-k8s-obs-demo"
+        "project": "https://github.com/rioloc/python-app-k8s-obs-demo",
+        "linkedin": "https://www.linkedin.com/in/carmelo-riolo-628690105",
+        "github": "https://github.com/rioloc"
       },
       {
         "name": "Lorenzo Catania",
         "image": "/images/events-speakers/LorenzoCatania.jpeg",
         "topic": "\"Compile\"-time checks in Python",
-        "topicEn": "\"Compile\"-time checks in Python"
+        "topicEn": "\"Compile\"-time checks in Python",
+        "website": "https://aegroto.github.io",
+        "linkedin": "https://www.linkedin.com/in/lorenzo-catania-aegroto",
+        "github": "https://github.com/aegroto"
       }
     ]
   },
@@ -74,7 +79,8 @@
         "topic": "The Pit is On: Pyth-On, l'intuito che si accende solo quando tutto il resto si spegne",
         "topicEn": "The Pit is On: Pyth-On, the intuition that only switches on when everything else switches off",
         "image": "/images/events-speakers/FrancescoGenovese.jpeg",
-        "slide": "https://bit.ly/4Ae6gcb"
+        "slide": "https://bit.ly/4Ae6gcb",
+        "website": "https://encreade.com"
       },
       {
         "name": "Stefano Borzì",
@@ -114,7 +120,9 @@
         "name": "Salvatore Rapisarda",
         "topic": "Condivisione delle ultime novità riguardo il linguaggio Python.",
         "topicEn": "Sharing the latest news about the Python language.",
-        "image": "/images/about/SalvoRapisarda.jpeg"
+        "image": "/images/about/SalvoRapisarda.jpeg",
+        "linkedin": "https://www.linkedin.com/in/salvorapi",
+        "github": "https://github.com/salvorapi"
       },
       {
         "name": "Enzo Camuto",
@@ -122,7 +130,9 @@
         "topicEn": "ThoroTest — Un'unica timeline per ogni test",
         "image": "/images/events-speakers/EnzoCamuto.jpeg",
         "project": "https://github.com/ecamuto/thorotest",
-        "demo": "https://thorotest.com/"
+        "demo": "https://thorotest.com/",
+        "linkedin": "https://www.linkedin.com/in/ecamuto",
+        "github": "https://github.com/ecamuto"
       }
     ]
   },
@@ -162,7 +172,9 @@
         "slide": "https://pitch.com/v/phidias-mzj4tg",
         "project": "https://github.com/corradosantoro/phidias",
         "project2": "https://github.com/Giovannicampo/phidias_samples",
-        "paper": "https://ceur-ws.org/Vol-2502/paper5.pdf"
+        "paper": "https://ceur-ws.org/Vol-2502/paper5.pdf",
+        "linkedin": "https://www.linkedin.com/in/teosche",
+        "github": "https://github.com/Teosche"
       },
       {
         "name": "Giovanni Campo",
@@ -172,7 +184,9 @@
         "slide": "https://pitch.com/v/phidias-mzj4tg",
         "project": "https://github.com/corradosantoro/phidias",
         "project2": "https://github.com/Giovannicampo/phidias_samples",
-        "paper": "https://ceur-ws.org/Vol-2502/paper5.pdf"
+        "paper": "https://ceur-ws.org/Vol-2502/paper5.pdf",
+        "linkedin": "https://www.linkedin.com/in/giovannicampo",
+        "github": "https://github.com/Giovannicampo"
       }
     ]
   },
@@ -211,7 +225,9 @@
         "name": "Andrea Modica",
         "topic": "Python & Digital Humanities",
         "topicEn": "Python & Digital Humanities",
-        "image": "/images/events-speakers/AndreaModica.jpg"
+        "image": "/images/events-speakers/AndreaModica.jpg",
+        "linkedin": "https://www.linkedin.com/in/modicaandrea",
+        "github": "https://github.com/Asterag"
       },
       {
         "name": "Flavia",
@@ -230,7 +246,10 @@
         "topic": "Distributed Systems and Big Data (DSBD) Project",
         "topicEn": "Distributed Systems and Big Data (DSBD) Project",
         "image": "/images/events-speakers/DarioCamonita.jpeg",
-        "project": "https://github.com/danterolle/dsbd"
+        "project": "https://github.com/danterolle/dsbd",
+        "website": "https://danterolle.github.io",
+        "linkedin": "https://www.linkedin.com/in/dario-c-74a887149",
+        "github": "https://github.com/danterolle"
       },
       {
         "name": "Matteo Jacopo Schembri",
@@ -377,7 +396,10 @@
         "name": "Luca Marturana",
         "topic": "Macchine a stati in Python",
         "topicEn": "State Machines in Python",
-        "image": "/images/events-speakers/Luca Marturana.jpeg"
+        "image": "/images/events-speakers/Luca Marturana.jpeg",
+        "website": "https://luca3m.me",
+        "linkedin": "https://www.linkedin.com/in/lucamarturana",
+        "github": "https://github.com/luca3m"
       },
       {
         "name": "Paolo Lo Bello",
@@ -495,7 +517,10 @@
         "name": "Raffaele Barone",
         "topic": "PyDivertimento (AoC & SpeechLess)",
         "topicEn": "PyDivertimento (AoC & SpeechLess)",
-        "image": "/images/events-speakers/RaffaeleBarone.jpeg"
+        "image": "/images/events-speakers/RaffaeleBarone.jpeg",
+        "website": "https://raffb.com",
+        "linkedin": "https://www.linkedin.com/in/raffb",
+        "github": "https://github.com/raffb"
       }
     ]
   },
@@ -531,13 +556,18 @@
         "name": "Salvatore Sanfilippo (antirez)",
         "topic": "MicroPython",
         "topicEn": "MicroPython",
-        "image": "/images/events-speakers/SalvatoreSanfilippo.jpeg"
+        "image": "/images/events-speakers/SalvatoreSanfilippo.jpeg",
+        "website": "https://antirez.com",
+        "linkedin": "https://www.linkedin.com/in/salvatore-sanfilippo-b52b47249",
+        "github": "https://github.com/antirez"
       },
       {
         "name": "Pietro Peterlongo",
         "topic": "PyScript",
         "topicEn": "PyScript",
-        "image": "/images/events-speakers/PietroPeterlongo.jpeg"
+        "image": "/images/events-speakers/PietroPeterlongo.jpeg",
+        "linkedin": "https://www.linkedin.com/in/pietro-peterlongo-b7605627",
+        "github": "https://github.com/pietroppeter"
       }
     ]
   },
