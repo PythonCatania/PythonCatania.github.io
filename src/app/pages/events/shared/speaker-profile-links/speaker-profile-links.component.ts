@@ -13,37 +13,8 @@ interface ProfileLink {
 @Component({
   selector: 'app-speaker-profile-links',
   imports: [IconGithubComponent, IconGlobeComponent, IconLinkedinComponent],
+  templateUrl: './speaker-profile-links.component.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  template: `
-    @if (links().length > 0) {
-      <ul class="mt-2 flex list-none gap-3 p-0">
-        @for (link of links(); track link.icon) {
-          <li>
-            <a
-              [href]="link.href"
-              target="_blank"
-              rel="noopener"
-              [attr.aria-label]="link.label"
-              [title]="link.label"
-              class="flex text-xl text-(--color-muted) transition-colors hover:text-(--color-primary-text)"
-            >
-              @switch (link.icon) {
-                @case ('globe') {
-                  <app-icon-globe />
-                }
-                @case ('linkedin') {
-                  <app-icon-linkedin />
-                }
-                @case ('github') {
-                  <app-icon-github />
-                }
-              }
-            </a>
-          </li>
-        }
-      </ul>
-    }
-  `,
 })
 export class SpeakerProfileLinksComponent {
   readonly speaker = input.required<SpeakerProfile>();
